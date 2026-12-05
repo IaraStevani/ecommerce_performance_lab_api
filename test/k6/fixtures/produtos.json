@@ -1,0 +1,22 @@
+[
+  { "termo": "Notebook", "categoria": "Electronics" },
+  { "termo": "Smartphone", "categoria": "Computers" },
+  { "termo": "Headphone", "categoria": "Smartphones" },
+  { "termo": "Keyboard", "categoria": "Gaming" },
+  { "termo": "Monitor", "categoria": "Books" },
+  { "termo": "JavaScript", "categoria": "Home" },
+  { "termo": "Cadeira", "categoria": "Sports" },
+  { "termo": "Camera", "categoria": "Audio" },
+  { "termo": "Smart TV", "categoria": "Kitchen" },
+  { "termo": "Running", "categoria": "Fashion" },
+  { "termo": "Notebook", "categoria": "Electronics 2" },
+  { "termo": "Smartphone", "categoria": "Computers 2" },
+  { "termo": "Headphone", "categoria": "Smartphones 2" },
+  { "termo": "Keyboard", "categoria": "Gaming 2" },
+  { "termo": "Monitor", "categoria": "Books 2" },
+  { "termo": "JavaScript", "categoria": "Home 2" },
+  { "termo": "Cadeira", "categoria": "Sports 2" },
+  { "termo": "Camera", "categoria": "Audio 2" },
+  { "termo": "Smart TV", "categoria": "Kitchen 2" },
+  { "termo": "Running", "categoria": "Fashion 2" }
+]
